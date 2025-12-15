@@ -1,0 +1,85 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* BODY */
+body {
+    margin: 0;
+    background: #ffeef7;
+    font-family: "Poppins", sans-serif;
+    color: #444;
+}
+
+/* HEADER */
+header {
+    background: #ff8ac7;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 28px;
+    border-bottom: 4px solid #ffb3dd;
+}
+
+/* NAVBAR */
+nav {
+    background: #ff9ed1;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ffe6f3;
+    text-shadow: 0 0 12px #fff;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 140, 199, 0.3);
+    animation: fadeIn 0.9s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* fotoku.jpeg
+ */
+.profile-pic {
+    width: 230px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    box-shadow: 0 0 25px rgba(255, 140, 199, 0.6);
+    animation: glow 3s infinite ease-in-out;
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 10px #ffc4e3; }
+    50% { box-shadow: 0 0 30px #ff8ac7; }
+    100% { box-shadow: 0 0 10px #ffc4e3; }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ffb6dd;
+    margin-top: 40px;
+    color: white;
+    font-weight: bold;
+}
